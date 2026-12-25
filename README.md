@@ -84,10 +84,6 @@ class Vishal:
 
 <img height="165" src="https://streak-stats.demolab.com?user=InrVishal&theme=tokyonight&hide_border=true&background=0D1117&ring=e8a33d&fire=e8a33d&currStreakLabel=e8a33d" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=InrVishal&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" />
-
 </div>
 
 ---
